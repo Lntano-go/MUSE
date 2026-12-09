@@ -2,15 +2,6 @@
 
 Multi-Trajectory Skill Evolution for Self-Evolving LLM Agents.
 
-Repository: https://github.com/Lntano-go/MUSE
-
-This method-code release contains multi-trajectory skill distillation,
-task-aware retrieval and gating, skill lifecycle management, and experiment
-utilities. Base LLM and ACE comparisons are included. Trace2Skill is an
-external baseline and its implementation is not included in this package.
-This release does not contain all comparator implementations or historical
-artifacts underlying the manuscript.
-
 ## Contents
 
 ```text
